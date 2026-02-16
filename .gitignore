@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+
+# Secrets
+.env
+
+# Outputs (keep your repo clean)
+runs/
+cache/
+
+# OS
+.DS_Store
